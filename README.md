@@ -1,16 +1,22 @@
 ## Sergei Chudarin
 
-Product designer and design lead. I teach agents to design in Figma.
+Product builder, product designer and design lead. I build design skills and tools for AI agents across Figma, prototypes and code.
 
-**[chudarin-figma-skills](https://github.com/schudarin/chudarin-figma-skills)**
-[![stars](https://img.shields.io/github/stars/schudarin/chudarin-figma-skills?style=flat&label=stars&color=444)](https://github.com/schudarin/chudarin-figma-skills/stargazers)
-[![license](https://img.shields.io/badge/license-MIT-444)](https://github.com/schudarin/chudarin-figma-skills/blob/main/LICENSE)
+**[chudarin-design-skills](https://github.com/schudarin/chudarin-design-skills)** · [skills.chudarin.com](https://skills.chudarin.com)
+[![stars](https://img.shields.io/github/stars/schudarin/chudarin-design-skills?style=flat&label=stars&color=444)](https://github.com/schudarin/chudarin-design-skills/stargazers)
+[![license](https://img.shields.io/badge/license-MIT-444)](https://github.com/schudarin/chudarin-design-skills/blob/main/LICENSE)
 
-Five skills that give Claude Code and Codex a process for Figma work: planning flows, auditing a design system, designing screens, writing to the Plugin API without silent failures, repairing detached variable bindings.
+Seven skills for Claude Code, Codex, Antigravity and other agents across Figma, HTML prototypes and product code: planning user flows, auditing a design system in Figma or code, designing screens with Draft/Design modes and a read-only critic, making presentations with verified numbers, avoiding silent Figma Plugin API failures, repairing detached variable bindings, and writing clear text with separate user and project voices.
 
-```
-/plugin marketplace add schudarin/chudarin-figma-skills
-/plugin install chudarin@chudarin
+```bash
+# Claude Code
+claude plugin marketplace add schudarin/chudarin-design-skills
+claude plugin install chudarin@chudarin
+
+# Codex
+npx skills add schudarin/chudarin-design-skills -a codex -g -y
+
+# Antigravity / other: clone and symlink skills/* into ~/.agents/skills/
 ```
 
 **[chudarin-context-mod](https://github.com/schudarin/chudarin-context-mod)**
